@@ -38,13 +38,9 @@ export default function Contact() {
                 Email: Druid.ldn@gmail.com
               </StyledContactText>
               <StyledContactText>
-                Phone Number: 07534717738
+                Phone Number: 07872651690
               </StyledContactText>
-               <StyledContactTitle>
-      
-                              Apologies recent server issues caused initial quotes not to be received, Please reach out if you have not heard back. Many thanks
 
-              </StyledContactTitle>
             </StyledContainer>
               {/* <ContactForm /> */}
           </ContactContainer>

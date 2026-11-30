@@ -51,7 +51,7 @@ export const ContactForm: React.FC = () => {
 
   return (
     <Form
-      action="https://formsubmit.co/luke.boat.apple@gmail.com"
+      action="https://formsubmit.co/druid.ldn@gmail.com"
       method="POST"
       onChange={handleSubmit}
     >

@@ -15,7 +15,7 @@ export default function Footer() {
             <div>
               <StyledFooterItalics>London N1 5SA :Address</StyledFooterItalics>
               <StyledFooterBracketed>Druid.ldn@gmail.com :Email</StyledFooterBracketed>
-              <StyledFooterBracketed>07534717738 :Phone</StyledFooterBracketed>
+              <StyledFooterBracketed>07872651690 :Phone</StyledFooterBracketed>
             </div>
       </FooterContainer>
     )
